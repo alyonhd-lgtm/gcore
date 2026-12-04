@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "1.0.79",
-  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.79/GCore.apk",
-  "changelog": "• Scegliendo un canale si legge subito cosa è in onda, senza dover scorrere\n• Il programma in onda ora sta sopra il tasto a tutto schermo"
+  "versionCode": 82,
+  "versionName": "1.0.81",
+  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.81/GCore.apk",
+  "changelog": "• Nuovo DNS consigliato: al primo accesso è già scritto, e da Utente → Cambia DNS si applica con un tasto\n• Guida TV visibile su quasi tutti i canali nella vista a 3 colonne\n• Diretta più pulita: niente repliche, highlights, canali esteri o +1 segnati come \"in onda\"\n• Partite in onda: elenco più completo"
 }
