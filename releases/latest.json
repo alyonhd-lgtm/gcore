@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "1.0.83",
-  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.83/GCore.apk",
-  "changelog": "• Diretta più precisa: niente repliche, talk show, documentari ed eventi fuori stagione\n• Guida TV della vista Live subito visibile (salvata, si aggiorna in sottofondo)\n• Home: nuova riga \"Partite in onda ora\", i canali recenti partono con un tocco\n• Home: per uscire serve premere Indietro due volte\n• Ricerca: canali in elenco con il programma in onda, senza doppioni\n• Player: programma in onda accanto al nome del canale, tolto il tasto velocità in diretta\n• Profilo più semplice: gli strumenti tecnici sono in \"Strumenti avanzati\"\n• Grafica più pulita: icone al posto delle emoji, vista a 3 colonne sistemata sul telefono"
+  "versionCode": 85,
+  "versionName": "1.0.84",
+  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.84/GCore.apk",
+  "changelog": "• Diretta: filtri Calcio, Basket e Altri sport, solo partite in corso o di oggi (niente repliche, controllate sui calendari ufficiali)\n• Film e Serie: nuova vista a categorie a 3 colonne e ricerca anche su TV\n• Telecomando: il fuoco non salta più tra le sezioni, si torna sempre dove eri\n• Ricerca: col telecomando si scende ai risultati senza restare bloccati nel campo\n• Connessione più stabile: si ripristina da sola dopo errori e nuovo pulsante \"Ripristina connessione\" in Utente\n• Meno problemi con le reti IPv6, senza toccare il modem\n• Login più semplice e schermata Utente più pulita"
 }
