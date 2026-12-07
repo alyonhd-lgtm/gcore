@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "1.0.85",
-  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.85/GCore.apk",
-  "changelog": "• Diretta e Home: niente più repliche tra le \"Partite in onda ora\", e restano visibili coppe, calcio femminile e Primavera\n• Telecomando: tornando indietro da un film, un canale o un episodio si riparte dalla card dove eri\n• Serie: dopo l'episodio resti sulla stessa stagione ed episodio\n• Ricerca più comoda col telecomando (la × si raggiunge, la tastiera non si riapre da sola)\n• Video più fluido durante lo zapping e Diretta che si apre più in fretta\n• Modifica credenziali: password nascosta e utilizzabile col telecomando\n• Piccole correzioni di stabilità"
+  "versionCode": 87,
+  "versionName": "1.0.86",
+  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.86/GCore.apk",
+  "changelog": "• Player su Fire Stick e TV: comandi e suggerimenti non restano più a schermo, spariscono da soli\n• Player: barra dei comandi non più tagliata ai bordi del televisore; ▼ apre le opzioni anche nei film\n• Player: se il caricamento si blocca riprova da solo, poi propone Riprova\n• Corretto un blocco dell'app tornando a una ricerca nei Film\n• Telecomando: la ricerca porta subito ai risultati e tornando indietro si resta dove eri\n• Piccole correzioni di stabilità"
 }
