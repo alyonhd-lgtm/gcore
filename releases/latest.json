@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "1.0.87",
-  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.87/GCore.apk",
-  "changelog": "• Film e Serie: in cima una barra per cercare e il tasto Per categoria (tolti Default e A-Z)\n• Vista per categoria: Indietro torna alla vista a righe invece che alla Home\n• Tornando dalla vista per categoria il telecomando riparte da Per categoria"
+  "versionCode": 89,
+  "versionName": "1.0.88",
+  "url": "https://github.com/alyonhd-lgtm/gcore/releases/download/v1.0.88/GCore.apk",
+  "changelog": "• Live, Film e Serie per categoria: tasti Indietro, cambio vista e impostazioni più grandi, comodi col dito e col telecomando\n• Col telecomando il tasto selezionato si illumina in arancione"
 }
